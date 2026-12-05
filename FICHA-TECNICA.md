@@ -10,10 +10,13 @@ Fecha: 2026-12-05
 
 ## 2. Diseño
 - **Tipo de solución:** Agencia / portafolio (página personal)
-- **Estilo base (Refero):** pendiente de elegir
-- **Estilos secundarios:** pendiente
-- **Sensación buscada:** pendiente
-- **Notas de adaptación:** pendiente
+- **Estilo base (Refero):** Moving Parts — Electric blueprint on matte paper — https://styles.refero.design/style/fb459c9d-c089-4d0b-b5b0-d147b1c4ebd7
+- **Estilos secundarios:** ninguno por ahora
+- **Sensación buscada:** técnica, precisa, confiable
+- **Notas de adaptación:** se toma el lenguaje de plano/diagrama (líneas, nodos, grilla) para evocar topologías de red. No se copia la marca, logo ni textos de Moving Parts.
+
+## Política de contenido
+Solo información profesional pública. Nunca publicar: DNI, teléfono, correo personal, fecha de nacimiento, dirección, sueldos, documentos internos de empleadores ni IDs de credenciales.
 
 ## 3. Alcance
 - **Páginas / secciones:** Inicio, A qué me dedico, Estudios, Experiencia, Eventos, Certificaciones, Portafolio de proyectos, Contacto.
