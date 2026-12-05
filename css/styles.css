@@ -217,6 +217,25 @@ h3 { font-weight: 600; font-size: 22px; line-height: 1.18; letter-spacing: -.01e
 .certs li { padding: 22px 0 22px; border-bottom: 1px solid var(--smoke); padding-right: 16px; }
 .certs h3 { font-size: 19px; margin-bottom: 6px; }
 
+/* Eventos */
+.events { border-top: 1px solid var(--ink); }
+.event {
+  display: grid; grid-template-columns: 220px 1fr auto; gap: 24px; align-items: center;
+  padding: 26px 0; border-bottom: 1px solid var(--ink);
+}
+.event__date { font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--ash); }
+.event__date span {
+  display: block; font: 700 40px/1 var(--sans); letter-spacing: -.04em;
+  color: var(--ink); text-transform: none; margin-bottom: 4px;
+}
+.event h3 { font-size: 24px; letter-spacing: -.02em; }
+.event p { color: #333; font-size: 16px; margin-top: 4px; }
+.tag {
+  font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .04em;
+  padding: 8px 14px; border-radius: 9999px; background: var(--ink); color: var(--pure);
+}
+.tag--line { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+
 /* Proyectos */
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .project {
@@ -288,6 +307,7 @@ h3 { font-weight: 600; font-size: 22px; line-height: 1.18; letter-spacing: -.01e
   .job__meta { grid-row: auto; flex-direction: row; flex-wrap: wrap; margin-bottom: 10px; }
   .edu { grid-template-columns: 1fr; }
   .projects { grid-template-columns: 1fr; }
+  .event { grid-template-columns: 1fr; gap: 10px; justify-items: start; }
   .panel { padding: 36px 24px; border-radius: 36px; }
   .ccna li { flex-direction: column; gap: 4px; }
   .project__body { padding: 24px; }
