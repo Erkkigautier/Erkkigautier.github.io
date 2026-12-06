@@ -5,7 +5,7 @@ import { Section } from './Section';
 
 export function Projects() {
   return (
-    <Section id="proyectos" label="06 · Portafolio" title="Proyectos">
+    <Section id="proyectos" label="05 · Proyectos" title="Cosas que construyo para aprender.">
       <ul className="projects">
         {projects.map((p) => (
           <li className="project" key={p.name}>

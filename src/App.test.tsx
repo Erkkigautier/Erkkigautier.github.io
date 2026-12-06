@@ -1,7 +1,7 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import App from './App';
-import { jobs, navItems, projects } from './data/profile';
+import { journey, navItems, principles, projects } from './data/profile';
 
 class IO {
   observe() {}
@@ -15,7 +15,7 @@ describe('App', () => {
     render(<App />);
     const h1 = screen.getAllByRole('heading', { level: 1 });
     expect(h1).toHaveLength(1);
-    expect(h1[0]).toHaveTextContent('Erick Gutiérrez');
+    expect(h1[0]).toHaveTextContent('Erick');
   });
 
   it('cada enlace del menú apunta a una sección existente', () => {
@@ -25,10 +25,12 @@ describe('App', () => {
     }
   });
 
-  it('lista todos los trabajos y proyectos', () => {
+  it('muestra recorrido, principios y proyectos completos', () => {
     render(<App />);
-    const exp = document.getElementById('experiencia')!;
-    expect(within(exp).getAllByRole('heading', { level: 3 })).toHaveLength(jobs.length);
+    const hops = document.getElementById('recorrido')!;
+    expect(within(hops).getAllByRole('heading', { level: 3 })).toHaveLength(journey.length);
+    const how = document.getElementById('como-trabajo')!;
+    expect(within(how).getAllByRole('heading', { level: 3 })).toHaveLength(principles.length);
     const proj = document.getElementById('proyectos')!;
     expect(within(proj).getAllByRole('heading', { level: 3 })).toHaveLength(projects.length);
   });

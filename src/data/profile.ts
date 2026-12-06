@@ -7,21 +7,19 @@ export const links = {
 
 export const person = {
   name: 'Erick Gutiérrez Remigio',
-  firstLine: 'Erick Gutiérrez',
-  secondLine: 'Remigio',
-  location: 'Lima, Perú · Disponible: presencial, híbrido o remoto',
-  pitch:
-    'Administrador de redes y comunicaciones. Mantengo identidades, equipos y redes en orden, y automatizo lo que se repite.',
+  greeting: 'Hola, soy Erick.',
+  location: 'Lima, Perú · Redes · Modern Workplace · Automatización',
+  statement:
+    'Trabajo en la parte de la tecnología que casi nadie ve: identidades, equipos y redes. Mi meta es que funcionen sin que nadie tenga que pensar en ellos, y automatizar lo que se repite.',
 };
 
 export type NavItem = { id: string; label: string };
 
 export const navItems: NavItem[] = [
-  { id: 'perfil', label: 'Perfil' },
-  { id: 'experiencia', label: 'Experiencia' },
-  { id: 'estudios', label: 'Estudios' },
-  { id: 'certificaciones', label: 'Certificaciones' },
-  { id: 'eventos', label: 'Eventos' },
+  { id: 'que-hago', label: 'Qué hago' },
+  { id: 'como-trabajo', label: 'Cómo trabajo' },
+  { id: 'recorrido', label: 'Recorrido' },
+  { id: 'aprendizaje', label: 'Aprendizaje' },
   { id: 'proyectos', label: 'Proyectos' },
 ];
 
@@ -31,108 +29,67 @@ export const skills: Skill[] = [
   {
     area: 'Cloud & Modern Workplace',
     title: 'Identidades y dispositivos',
-    text: 'Entra ID y Microsoft 365. Políticas de compliance y perfiles de configuración en Intune. Aprovisionamiento con Autopilot.',
+    text: 'Que cada persona tenga el acceso justo y un equipo listo para trabajar. Entra ID, Microsoft 365, Intune y Autopilot.',
   },
   {
     area: 'Redes y conectividad',
-    title: 'Routing & switching Cisco',
-    text: 'Switches, access points y cableado estructurado. Diagnóstico de conectividad, DNS y direccionamiento IP.',
+    title: 'Routing & switching',
+    text: 'Switches, access points y cableado. Cuando algo no conecta, sigo el camino del paquete hasta encontrar el porqué.',
   },
   {
     area: 'Automatización',
     title: 'Procesos que se ejecutan solos',
-    text: 'Flujos en Power Automate para el ciclo de vida de activos TI. Agentes en Copilot Studio. Ansible para configuración remota.',
+    text: 'Si una tarea se repite, la convierto en un flujo. Power Automate, agentes en Copilot Studio y Ansible.',
   },
   {
     area: 'Gestión de servicios',
-    title: 'Service Desk con SLA',
-    text: 'Incidentes y requerimientos N1–N2 en Aranda y Zendesk. Exchange Online, Teams y SharePoint con permisos de menor privilegio.',
+    title: 'Soporte con criterio',
+    text: 'Del ticket al cierre, con tiempos claros y permisos de menor privilegio. Exchange Online, Teams y SharePoint.',
   },
 ];
 
-export type Job = {
-  period: string;
-  role: string;
-  org: string;
-  current?: boolean;
-  tasks: string[];
-};
+// Principios deducidos de la experiencia. Revisar y ajustar con voz propia.
+export type Principle = { n: string; title: string; text: string };
 
-export const jobs: Job[] = [
+export const principles: Principle[] = [
   {
-    period: 'Sept. 2025 — actualidad',
-    role: 'Analista de Soporte N2',
-    org: 'Grupo DC · Lima',
-    current: true,
-    tasks: [
-      'Identidades y accesos en Entra ID y Microsoft 365, alineados a políticas de seguridad.',
-      'Políticas de compliance y configuración en Intune para móviles y equipos de escritorio.',
-      'Flujos en Power Automate para entrega y devolución de activos TI.',
-      'Exchange Online, Teams y SharePoint con gobierno de permisos internos y externos.',
-    ],
+    n: '01',
+    title: 'Lo que se repite, se automatiza',
+    text: 'Entregar y devolver un equipo no debería depender de la memoria de alguien. Prefiero un flujo que lo haga igual cada vez.',
   },
   {
-    period: 'Dic. 2023 — ago. 2025',
-    role: 'Asistente de Soporte N1',
-    org: 'inLearning Institutos · Lima',
-    tasks: [
-      'Soporte a equipos de cómputo y audiovisuales en sesiones presenciales y virtuales.',
-      'Mantenimiento preventivo y correctivo, inventario y trazabilidad de activos.',
-      'Microsoft Teams, Moodle y EVA, con capacitación a docentes y estudiantes.',
-    ],
+    n: '02',
+    title: 'El acceso justo, ni más ni menos',
+    text: 'Cada permiso tiene un motivo. El menor privilegio no frena a nadie si se diseña bien desde el inicio.',
   },
   {
-    period: 'May. 2023 — nov. 2023',
-    role: 'Analista N2',
-    org: 'Prymera — Caja de Ahorro y Crédito · Lima',
-    tasks: [
-      'Soporte N2 en aplicaciones críticas y plataformas financieras.',
-      'Ciclo de vida de usuarios y permisos con el principio de menor privilegio.',
-      'Servidores en VMware vSphere, access points, switches y cableado estructurado.',
-    ],
+    n: '03',
+    title: 'Cerrar es entender',
+    text: 'Un ticket resuelto que vuelve no está resuelto. Busco la causa, no solo el síntoma.',
   },
   {
-    period: 'Feb. 2023 — abr. 2023',
-    role: 'Especialista de Service Desk',
-    org: 'Canvia',
-    tasks: [
-      'Incidentes N1–N2 con acceso remoto y seguimiento hasta el cierre.',
-      'Aprovisionamiento automatizado de equipos con Intune y Autopilot.',
-    ],
-  },
-  {
-    period: 'Abr. 2022 — feb. 2023',
-    role: 'Auxiliar de Soporte TI',
-    org: 'UTP Universidad Tecnológica del Perú · Lima',
-    tasks: [
-      'Mesa de ayuda en campo con Zendesk y control de tiempos de respuesta.',
-      'Mantenimiento preventivo en laboratorios y aulas. Inventario de la sede.',
-    ],
-  },
-  {
-    period: 'Dic. 2021 — ene. 2022',
-    role: 'Auxiliar de Helpdesk',
-    org: 'CallSouth Perú',
-    tasks: [],
+    n: '04',
+    title: 'Ordenado para el siguiente',
+    text: 'Inventario, trazabilidad y documentación. Lo que dejo tiene que poder entenderlo otra persona.',
   },
 ];
 
-export type Study = { period: string; title: string; school: string; main?: boolean };
+export const journeyIntro =
+  'Empecé en 2021 en mesa de ayuda. Desde entonces pasé por universidades, banca e institutos, siempre un paso más cerca de la infraestructura: del teléfono al campo, del campo al N2, y del N2 a automatizar.';
 
-export const studies: Study[] = [
-  {
-    period: 'Mar. 2019 — dic. 2025 · Egresado 2025-II',
-    title: 'Técnico Profesional en Administración de Redes y Comunicaciones',
-    school: 'Instituto de Educación Superior CIBERTEC · 6 ciclos (3 años)',
-    main: true,
-  },
-  {
-    period: 'Jul. 2025 — dic. 2025',
-    title: 'Computer Systems Networking and Telecommunications',
-    school: 'Cisco Networking Academy',
-  },
-  { period: 'Ago. 2021 — oct. 2021', title: 'SQL Server 2019 Expert', school: 'NEXTECH' },
+export type Hop = { year: string; role: string; place: string; current?: boolean };
+
+export const journey: Hop[] = [
+  { year: '2021', role: 'Helpdesk', place: 'CallSouth' },
+  { year: '2022', role: 'Soporte TI en campo', place: 'UTP' },
+  { year: '2023', role: 'Service Desk', place: 'Canvia' },
+  { year: '2023', role: 'Soporte N2 en banca', place: 'Prymera' },
+  { year: '2023', role: 'Soporte educativo', place: 'inLearning' },
+  { year: '2025', role: 'Soporte N2 · Modern Workplace', place: 'Grupo DC', current: true },
 ];
+
+export const education =
+  'Técnico Profesional en Administración de Redes y Comunicaciones por CIBERTEC (egresado 2025) y formación en Cisco Networking Academy.';
 
 export const ccnaPath: { course: string; date: string }[] = [
   { course: 'Introduction to Networks', date: '2020 · 2023' },
@@ -140,57 +97,21 @@ export const ccnaPath: { course: string; date: string }[] = [
   { course: 'Enterprise Networking, Security & Automation', date: 'Dic. 2024' },
 ];
 
-export const certs: { name: string; issuer: string }[] = [
-  { name: 'Network Security', issuer: 'Cisco · Abr. 2026' },
-  { name: 'CyberOps Associate', issuer: 'Cisco · 2024' },
-  { name: 'Cybersecurity Essentials', issuer: 'Cisco · 2024' },
-  { name: 'Introduction to Cybersecurity', issuer: 'Cisco · 2024' },
-  { name: 'IT Essentials', issuer: 'Cisco · Sep. 2019' },
-  { name: 'Linux Unhatched', issuer: 'NDG · Cisco NetAcad' },
-  { name: 'SQL Server 2019 Expert', issuer: 'NEXTECH · 2021' },
+export const certs: string[] = [
+  'Network Security',
+  'CyberOps Associate',
+  'Cybersecurity Essentials',
+  'Introduction to Cybersecurity',
+  'IT Essentials',
+  'Linux Unhatched',
+  'SQL Server 2019 Expert',
 ];
 
-export type EventItem = {
-  datetime: string;
-  big: string;
-  rest?: string;
-  name: string;
-  detail: string;
-  mode: 'Virtual' | 'Presencial';
-};
-
-export const events: EventItem[] = [
-  {
-    datetime: '2026-11-17',
-    big: '17–20',
-    rest: 'nov. 2026',
-    name: 'Microsoft Ignite 2026',
-    detail: 'IA, seguridad y Microsoft 365 · Edición digital',
-    mode: 'Virtual',
-  },
-  {
-    datetime: '2026-11',
-    big: 'Nov.',
-    rest: '2026',
-    name: 'AWS Student Community Day Lima 2026',
-    detail: 'Comunidad de AWS · Lima',
-    mode: 'Presencial',
-  },
-  {
-    datetime: '2026-11',
-    big: 'Nov.',
-    rest: '2026',
-    name: 'DevFest Lima 2026',
-    detail: 'Google Developer Groups · Lima',
-    mode: 'Presencial',
-  },
-  {
-    datetime: '2026',
-    big: '2026',
-    name: 'Kubernetes Community Days Lima 2026',
-    detail: 'Cloud native y Kubernetes · Lima',
-    mode: 'Presencial',
-  },
+export const community: { name: string; when: string }[] = [
+  { name: 'Microsoft Ignite', when: 'nov. 2026 · virtual' },
+  { name: 'AWS Student Community Day Lima', when: 'nov. 2026' },
+  { name: 'DevFest Lima', when: 'nov. 2026' },
+  { name: 'Kubernetes Community Days Lima', when: '2026' },
 ];
 
 export type ProjectScreen =

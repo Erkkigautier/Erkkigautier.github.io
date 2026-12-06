@@ -4,13 +4,13 @@ import { Section } from './Section';
 export function Profile() {
   return (
     <Section
-      id="perfil"
-      label="01 · A qué me dedico"
-      title="Desde 2021 en soporte e infraestructura TI, del ticket a la automatización."
+      id="que-hago"
+      label="01 · Qué hago"
+      title="Mantengo en orden lo que hace funcionar a una organización."
     >
       <p className="intro">
-        Técnico egresado de CIBERTEC. Trabajo en entornos híbridos, on-premise y cloud. Uso la
-        tecnología para resolver incidencias y también para que la organización trabaje más rápido.
+        Trabajo en entornos híbridos, on-premise y cloud. Uso la tecnología para resolver
+        incidencias, y también para que la organización trabaje más rápido.
       </p>
       <ul className="skills">
         {skills.map((s) => (

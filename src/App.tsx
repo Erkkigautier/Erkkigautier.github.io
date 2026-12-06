@@ -1,13 +1,12 @@
-import { Certifications } from './components/Certifications';
+import { Approach } from './components/Approach';
 import { Contact } from './components/Contact';
-import { Events } from './components/Events';
-import { Experience } from './components/Experience';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
+import { Journey } from './components/Journey';
+import { Learning } from './components/Learning';
 import { Nav } from './components/Nav';
 import { Profile } from './components/Profile';
 import { Projects } from './components/Projects';
-import { Studies } from './components/Studies';
 
 export default function App() {
   return (
@@ -19,10 +18,9 @@ export default function App() {
       <main id="contenido">
         <Hero />
         <Profile />
-        <Experience />
-        <Studies />
-        <Certifications />
-        <Events />
+        <Approach />
+        <Journey />
+        <Learning />
         <Projects />
         <Contact />
       </main>
